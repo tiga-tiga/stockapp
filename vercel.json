@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "buildCommand": "npm run db:migrate:ci && npm run build",
+  "regions": ["fra1"],
+  "functions": {
+    "app/(dashboard)/inventory/import/**/*.tsx": { "maxDuration": 60 }
+  }
+}
